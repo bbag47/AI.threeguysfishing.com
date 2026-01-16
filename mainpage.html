@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Three Guys Fishing | Premium Custom Lures</title>
+    <title>Three Guys Fishing | Custom Lures & Tackle</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -19,87 +20,117 @@
         }
     </script>
 </head>
-<body class="bg-slate-50 text-deepwater font-sans">
+<body class="bg-slate-50 text-deepwater font-sans scroll-smooth">
 
     <!-- Navigation -->
-    <nav class="bg-deepwater text-white p-4 sticky top-0 z-50 border-b border-rust">
+    <nav class="bg-deepwater text-white p-4 sticky top-0 z-50 border-b border-rust shadow-xl">
         <div class="container mx-auto flex justify-between items-center">
             <h1 class="text-2xl font-black italic tracking-tighter">THREE GUYS FISHING</h1>
-            <ul class="flex gap-6 font-semibold uppercase text-sm tracking-widest">
+            <ul class="hidden md:flex gap-8 font-semibold uppercase text-xs tracking-widest">
                 <li><a href="#shop" class="hover:text-rust transition">Shop</a></li>
+                <li><a href="#team" class="hover:text-rust transition">Meet the Guys</a></li>
+                <li><a href="#catch" class="hover:text-rust transition">Catch of the Week</a></li>
                 <li><a href="#contact" class="hover:text-rust transition">Contact</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header class="relative h-[50vh] flex items-center justify-center text-center text-white">
-        <div class="absolute inset-0 bg-[url('https://images.unsplash.com')] bg-cover bg-center">
-            <div class="absolute inset-0 bg-deepwater/60"></div>
+    <!-- Hero -->
+    <header class="relative h-[60vh] flex items-center justify-center text-center text-white">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com')] bg-cover bg-fixed bg-center">
+            <div class="absolute inset-0 bg-deepwater/70"></div>
         </div>
         <div class="relative z-10 px-4">
-            <h2 class="text-6xl font-black mb-4">REEL 'EM IN.</h2>
-            <p class="text-lg uppercase tracking-[0.3em] font-light">Custom baits for serious anglers</p>
+            <h2 class="text-6xl md:text-8xl font-black mb-4 italic">BORN IN THE BOAT.</h2>
+            <p class="text-lg md:text-xl uppercase tracking-[0.4em] font-light text-rust font-bold">The Ultimate Hand-Painted Lures</p>
         </div>
     </header>
 
-    <!-- Products -->
-    <section id="shop" class="py-20 container mx-auto px-4">
-        <div class="flex items-center gap-4 mb-12">
-            <h3 class="text-3xl font-black uppercase italic">The Tackle Box</h3>
-            <div class="h-1 flex-grow bg-rust/20"></div>
+    <!-- Meet The Guys -->
+    <section id="team" class="py-24 container mx-auto px-4">
+        <div class="text-center mb-16">
+            <h3 class="text-4xl font-black uppercase italic mb-4">Meet the Guys</h3>
+            <div class="w-24 h-1 bg-rust mx-auto"></div>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
-            <div class="group cursor-pointer">
-                <div class="h-64 bg-river rounded-lg mb-4 group-hover:scale-[1.02] transition duration-300"></div>
-                <h4 class="font-bold text-xl uppercase">The OG Popper</h4>
-                <p class="text-river font-bold">$14.99</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="text-center">
+                <div class="w-48 h-48 bg-river rounded-full mx-auto mb-6 border-4 border-rust overflow-hidden">
+                    <img src="https://images.unsplash.com" alt="Founder" class="grayscale hover:grayscale-0 transition duration-500">
+                </div>
+                <h4 class="text-xl font-bold uppercase">The Painter</h4>
+                <p class="text-river mt-2 italic">"If the scale pattern isn't perfect, it doesn't leave the shop."</p>
             </div>
-            <div class="group cursor-pointer">
-                <div class="h-64 bg-river rounded-lg mb-4 group-hover:scale-[1.02] transition duration-300"></div>
-                <h4 class="font-bold text-xl uppercase">Deep Diver Shad</h4>
-                <p class="text-river font-bold">$12.99</p>
+            <div class="text-center">
+                <div class="w-48 h-48 bg-river rounded-full mx-auto mb-6 border-4 border-rust overflow-hidden">
+                    <img src="https://images.unsplash.com" alt="Founder" class="grayscale hover:grayscale-0 transition duration-500">
+                </div>
+                <h4 class="text-xl font-bold uppercase">The Tester</h4>
+                <p class="text-river mt-2 italic">Spent 300 days on the water last year refining the swim action.</p>
             </div>
-            <div class="group cursor-pointer">
-                <div class="h-64 bg-river rounded-lg mb-4 group-hover:scale-[1.02] transition duration-300"></div>
-                <h4 class="font-bold text-xl uppercase">Neon Jig Head</h4>
-                <p class="text-river font-bold">$8.99</p>
+            <div class="text-center">
+                <div class="w-48 h-48 bg-river rounded-full mx-auto mb-6 border-4 border-rust overflow-hidden">
+                    <img src="https://images.unsplash.com" alt="Founder" class="grayscale hover:grayscale-0 transition duration-500">
+                </div>
+                <h4 class="text-xl font-bold uppercase">The Navigator</h4>
+                <p class="text-river mt-2 italic">Knows every secret honey hole from here to the coast.</p>
             </div>
         </div>
     </section>
 
-    <!-- Contact Form Section -->
-    <section id="contact" class="bg-river py-20 text-white">
-        <div class="max-w-2xl mx-auto px-4">
-            <div class="text-center mb-12">
-                <h3 class="text-4xl font-black uppercase italic mb-2">Drop a Line</h3>
-                <p class="text-slate-300">Questions about a custom order? Let us know.</p>
+    <!-- Catch of the Week (Community Section) -->
+    <section id="catch" class="bg-deepwater py-24 text-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h3 class="text-5xl font-black uppercase italic mb-6 text-rust">Catch of the Week</h3>
+                    <p class="text-xl text-slate-300 mb-8 leading-relaxed">
+                        Last Tuesday, Mike pulled this 8lb tank out of the brush using our <span class="text-white font-bold">Midnight Shadow Crankbait</span>. 
+                        Tag us to be featured.
+                    </p>
+                    <button class="border-2 border-rust text-rust hover:bg-rust hover:text-white px-8 py-3 font-bold transition">Submit Your Catch</button>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="bg-river p-2 rounded-lg shadow-2xl rotate-2">
+                        <img src="https://images.unsplash.com" class="rounded border border-deepwater">
+                    </div>
+                </div>
             </div>
-            
-            <form action="#" method="POST" class="space-y-6">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div>
-                        <label class="block uppercase text-xs font-bold mb-2 tracking-widest">Name</label>
-                        <input type="text" name="name" class="w-full bg-deepwater border border-slate-600 rounded p-3 focus:outline-none focus:border-rust" placeholder="John Doe" required>
-                    </div>
-                    <div>
-                        <label class="block uppercase text-xs font-bold mb-2 tracking-widest">Email</label>
-                        <input type="email" name="email" class="w-full bg-deepwater border border-slate-600 rounded p-3 focus:outline-none focus:border-rust" placeholder="john@example.com" required>
-                    </div>
+        </div>
+    </section>
+
+    <!-- Shop Grid -->
+    <section id="shop" class="py-24 container mx-auto px-4">
+        <h3 class="text-3xl font-black uppercase italic mb-12 border-l-8 border-rust pl-4">Current Stock</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <!-- Lure Item -->
+            <div class="bg-white p-4 border border-slate-200 hover:shadow-xl transition group">
+                <div class="bg-slate-100 aspect-square mb-4 overflow-hidden relative">
+                    <span class="absolute top-2 left-2 bg-rust text-white text-[10px] px-2 py-1 font-bold">NEW</span>
+                    <div class="w-full h-full bg-river"></div>
                 </div>
-                <div>
-                    <label class="block uppercase text-xs font-bold mb-2 tracking-widest">Message</label>
-                    <textarea name="message" rows="5" class="w-full bg-deepwater border border-slate-600 rounded p-3 focus:outline-none focus:border-rust" placeholder="Tell us what you're fishing for..." required></textarea>
-                </div>
-                <button type="submit" class="w-full bg-rust hover:bg-orange-700 text-white font-black py-4 rounded uppercase tracking-widest transition">
-                    Send Message
-                </button>
+                <h5 class="font-bold uppercase text-sm">Deep Diver X</h5>
+                <p class="text-rust font-black">$18.00</p>
+                <button class="w-full mt-4 bg-deepwater text-white py-2 text-xs font-bold hover:bg-river transition uppercase">Quick Add</button>
+            </div>
+            <!-- Repeat items as needed... -->
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-river py-24 text-white">
+        <div class="max-w-xl mx-auto px-4 text-center">
+            <h3 class="text-4xl font-black uppercase italic mb-8">Drop a Line</h3>
+            <form class="space-y-4">
+                <input type="text" placeholder="Your Name" class="w-full bg-deepwater border border-slate-500 p-4 focus:border-rust outline-none">
+                <input type="email" placeholder="Email Address" class="w-full bg-deepwater border border-slate-500 p-4 focus:border-rust outline-none">
+                <textarea placeholder="How can we help?" rows="4" class="w-full bg-deepwater border border-slate-500 p-4 focus:border-rust outline-none"></textarea>
+                <button class="w-full bg-rust py-4 font-black uppercase tracking-tighter hover:scale-95 transition">Send Message</button>
             </form>
         </div>
     </section>
 
-    <footer class="bg-deepwater text-slate-500 py-10 text-center text-xs uppercase tracking-widest">
-        <p>&copy; 2026 Three Guys Fishing Co. | Handmade in the USA</p>
+    <footer class="bg-deepwater py-8 text-center text-slate-500 text-xs font-bold uppercase tracking-widest">
+        &copy; 2026 Three Guys Fishing Co. | Built for the long haul.
     </footer>
 
 </body>
